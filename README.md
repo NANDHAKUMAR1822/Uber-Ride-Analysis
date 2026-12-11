@@ -25,8 +25,9 @@ The analysis includes:
 - Identifying useful trends and insights
 
   ## Project Files
-  -'uber_ride.ipynb' - Complete analysis and visualizations
+  -'uber_ride.ipynb' - Complete analysis and visualizations in notebook
   -'uber_data.csv' - Dataset used for analysis
+  -'uber.py' - contains python file for the project 
 
   ## Conclusions
   The project demonstrates  how python and data analysis techniques can be used to explore real-world ride data and
